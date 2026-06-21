@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\bin\Debug\net10.0\Prompt12_ThreadSynchronization.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\bin\Debug\net10.0\Prompt12_ThreadSynchronization.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\bin\Debug\net10.0\Prompt12_ThreadSynchronization.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\bin\Debug\net10.0\Prompt12_ThreadSynchronization.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\bin\Debug\net10.0\Prompt12_ThreadSynchronization.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\refint\Prompt12_ThreadSynchronization.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\Prompt12_ThreadSynchronization.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt12_ThreadSynchronization\obj\Debug\net10.0\ref\Prompt12_ThreadSynchronization.dll

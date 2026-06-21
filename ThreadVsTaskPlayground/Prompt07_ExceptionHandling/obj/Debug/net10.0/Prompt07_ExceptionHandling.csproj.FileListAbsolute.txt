@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\bin\Debug\net10.0\Prompt07_ExceptionHandling.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\bin\Debug\net10.0\Prompt07_ExceptionHandling.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\bin\Debug\net10.0\Prompt07_ExceptionHandling.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\bin\Debug\net10.0\Prompt07_ExceptionHandling.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\bin\Debug\net10.0\Prompt07_ExceptionHandling.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\refint\Prompt07_ExceptionHandling.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\Prompt07_ExceptionHandling.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt07_ExceptionHandling\obj\Debug\net10.0\ref\Prompt07_ExceptionHandling.dll

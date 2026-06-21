@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt10_BackgroundWorkerStyle/1.0.0": {
+        "runtime": {
+          "Prompt10_BackgroundWorkerStyle.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt10_BackgroundWorkerStyle/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

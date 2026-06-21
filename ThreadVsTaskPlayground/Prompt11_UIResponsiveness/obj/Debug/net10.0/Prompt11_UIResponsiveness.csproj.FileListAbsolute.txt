@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\bin\Debug\net10.0\Prompt11_UIResponsiveness.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\bin\Debug\net10.0\Prompt11_UIResponsiveness.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\bin\Debug\net10.0\Prompt11_UIResponsiveness.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\bin\Debug\net10.0\Prompt11_UIResponsiveness.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\bin\Debug\net10.0\Prompt11_UIResponsiveness.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\refint\Prompt11_UIResponsiveness.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\Prompt11_UIResponsiveness.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt11_UIResponsiveness\obj\Debug\net10.0\ref\Prompt11_UIResponsiveness.dll

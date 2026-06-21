@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\bin\Debug\net10.0\Prompt06_TaskIsNotThread.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\bin\Debug\net10.0\Prompt06_TaskIsNotThread.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\bin\Debug\net10.0\Prompt06_TaskIsNotThread.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\bin\Debug\net10.0\Prompt06_TaskIsNotThread.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\bin\Debug\net10.0\Prompt06_TaskIsNotThread.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\refint\Prompt06_TaskIsNotThread.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\Prompt06_TaskIsNotThread.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt06_TaskIsNotThread\obj\Debug\net10.0\ref\Prompt06_TaskIsNotThread.dll

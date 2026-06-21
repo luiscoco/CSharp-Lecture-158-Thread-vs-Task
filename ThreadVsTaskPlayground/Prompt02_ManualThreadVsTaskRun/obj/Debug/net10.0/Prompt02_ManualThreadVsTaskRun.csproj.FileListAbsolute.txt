@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\bin\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\bin\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\bin\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\bin\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\bin\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\refint\Prompt02_ManualThreadVsTaskRun.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\Prompt02_ManualThreadVsTaskRun.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt02_ManualThreadVsTaskRun\obj\Debug\net10.0\ref\Prompt02_ManualThreadVsTaskRun.dll

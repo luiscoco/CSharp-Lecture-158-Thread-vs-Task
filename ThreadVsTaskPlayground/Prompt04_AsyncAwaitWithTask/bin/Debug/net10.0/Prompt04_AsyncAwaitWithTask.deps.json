@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt04_AsyncAwaitWithTask/1.0.0": {
+        "dependencies": {
+          "ThreadVsTaskPlayground.Examples": "1.0.0"
+        },
+        "runtime": {
+          "Prompt04_AsyncAwaitWithTask.dll": {}
+        }
+      },
+      "ThreadVsTaskPlayground.Examples/1.0.0": {
+        "runtime": {
+          "ThreadVsTaskPlayground.Examples.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt04_AsyncAwaitWithTask/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ThreadVsTaskPlayground.Examples/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

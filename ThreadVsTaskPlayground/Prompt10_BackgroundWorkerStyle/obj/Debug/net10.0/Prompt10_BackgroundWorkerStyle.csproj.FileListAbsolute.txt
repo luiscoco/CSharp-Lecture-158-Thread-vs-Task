@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\bin\Debug\net10.0\Prompt10_BackgroundWorkerStyle.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\bin\Debug\net10.0\Prompt10_BackgroundWorkerStyle.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\bin\Debug\net10.0\Prompt10_BackgroundWorkerStyle.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\bin\Debug\net10.0\Prompt10_BackgroundWorkerStyle.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\bin\Debug\net10.0\Prompt10_BackgroundWorkerStyle.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\refint\Prompt10_BackgroundWorkerStyle.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\Prompt10_BackgroundWorkerStyle.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt10_BackgroundWorkerStyle\obj\Debug\net10.0\ref\Prompt10_BackgroundWorkerStyle.dll

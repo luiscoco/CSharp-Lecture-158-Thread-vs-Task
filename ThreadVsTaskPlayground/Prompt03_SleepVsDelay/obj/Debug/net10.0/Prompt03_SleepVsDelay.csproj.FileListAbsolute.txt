@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\bin\Debug\net10.0\Prompt03_SleepVsDelay.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\bin\Debug\net10.0\Prompt03_SleepVsDelay.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\bin\Debug\net10.0\Prompt03_SleepVsDelay.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\bin\Debug\net10.0\Prompt03_SleepVsDelay.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\bin\Debug\net10.0\Prompt03_SleepVsDelay.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\refint\Prompt03_SleepVsDelay.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\Prompt03_SleepVsDelay.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt03_SleepVsDelay\obj\Debug\net10.0\ref\Prompt03_SleepVsDelay.dll

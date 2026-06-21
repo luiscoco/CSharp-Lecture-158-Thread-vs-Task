@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/ThreadVsTaskPlayground/">
+    <Project Path="ThreadVsTaskPlayground/Prompt01_ThreadVsTaskPlayground/Prompt01_ThreadVsTaskPlayground.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt02_ManualThreadVsTaskRun/Prompt02_ManualThreadVsTaskRun.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt03_SleepVsDelay/Prompt03_SleepVsDelay.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt04_AsyncAwaitWithTask/Prompt04_AsyncAwaitWithTask.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt05_ThreadPoolAndTaskRun/Prompt05_ThreadPoolAndTaskRun.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt06_TaskIsNotThread/Prompt06_TaskIsNotThread.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt07_ExceptionHandling/Prompt07_ExceptionHandling.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt08_CancellationToken/Prompt08_CancellationToken.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt09_LongRunningTask/Prompt09_LongRunningTask.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt10_BackgroundWorkerStyle/Prompt10_BackgroundWorkerStyle.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt11_UIResponsiveness/Prompt11_UIResponsiveness.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt12_ThreadSynchronization/Prompt12_ThreadSynchronization.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt13_WhenAllVsManyThreads/Prompt13_WhenAllVsManyThreads.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt14_FireAndForgetRisks/Prompt14_FireAndForgetRisks.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt15_DecisionGuide/Prompt15_DecisionGuide.csproj" />
+    <Project Path="ThreadVsTaskPlayground/Prompt16_UnitTests/Prompt16_UnitTests.csproj" />
+    <Project Path="ThreadVsTaskPlayground/ThreadVsTaskPlayground.Examples/ThreadVsTaskPlayground.Examples.csproj" />
+  </Folder>
+</Solution>

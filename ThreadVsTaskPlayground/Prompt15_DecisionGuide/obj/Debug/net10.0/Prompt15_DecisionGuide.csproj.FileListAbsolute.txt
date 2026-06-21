@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\bin\Debug\net10.0\Prompt15_DecisionGuide.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\bin\Debug\net10.0\Prompt15_DecisionGuide.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\bin\Debug\net10.0\Prompt15_DecisionGuide.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\bin\Debug\net10.0\Prompt15_DecisionGuide.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\bin\Debug\net10.0\Prompt15_DecisionGuide.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\refint\Prompt15_DecisionGuide.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\Prompt15_DecisionGuide.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt15_DecisionGuide\obj\Debug\net10.0\ref\Prompt15_DecisionGuide.dll

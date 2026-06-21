@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\bin\Debug\net10.0\Prompt09_LongRunningTask.exe
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\bin\Debug\net10.0\Prompt09_LongRunningTask.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\bin\Debug\net10.0\Prompt09_LongRunningTask.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\bin\Debug\net10.0\Prompt09_LongRunningTask.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\bin\Debug\net10.0\Prompt09_LongRunningTask.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\refint\Prompt09_LongRunningTask.dll
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\Prompt09_LongRunningTask.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 158 - Thread vs Task\ThreadVsTaskPlayground\Prompt09_LongRunningTask\obj\Debug\net10.0\ref\Prompt09_LongRunningTask.dll
